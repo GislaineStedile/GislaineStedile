@@ -1,6 +1,6 @@
 ## Oi! Eu sou Gislaine Stedile👋
 
-- 📕 Estou estudando analíse em desenvolvimento de dados.
+- 📕 Estou cursando analíse e desenvolvimento de dados.
 - 💻 Aperfeiçoando habilidades em desenvolvimento Back-End utilizando Java, Spring Boot, arquitetura RESTful e implementação de CRUD.
 
 
