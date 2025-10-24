@@ -17,6 +17,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
 </div>
+
 <br>
 <div align="left">
   <a href="mailto:gislainestedile6@gmail.com" target="_blank">
@@ -28,7 +29,6 @@
   <a href="https://wa.me/5547992689057" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" height="40px"/>
   </a>
-
 </div>
 
 
